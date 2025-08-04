@@ -11,18 +11,25 @@ This repository demonstrates **two separate implementations** of the **Observer 
 
 To clone this repository and run either implementation:
 
+---
 
 git clone https://github.com/jennifereunice/observer-pattern.git
 cd observer-pattern
 
+---
 
 cd WeatherData
+
 javac *.java
+
 java WeatherStation.java
 
+---
 
 cd NewsPaper
+
 javac *.java
+
 java NewsPaperStation.java
 
 
