@@ -1,3 +1,5 @@
+import java.util.List;
+import java.util.ArrayList;
 public class NewsPaper implements Subject{
 private List<Observer> observers;
 private String message;
@@ -24,7 +26,7 @@ ob.Update(message);
 }
 }
 
-public void NewLetter(String m){
+public void NewsLetter(String m){
 this.message=m;
 Notify();
 }
